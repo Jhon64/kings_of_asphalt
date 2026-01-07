@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "982631572426",
+    "project_id": "king-of-asphalt",
+    "storage_bucket": "king-of-asphalt.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982631572426:android:fbf4ab76612d994dc92533",
+        "android_client_info": {
+          "package_name": "com.example.kings_of_asphalt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxxb43YlxXkrCRLo8wh_LUs739EU8sqzM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
